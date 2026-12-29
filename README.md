@@ -37,7 +37,7 @@ The password and its full hash are never transmitted, stored, or logged.
 
 | Desktop | Mobile |
 | :---: | :---: |
-| ![PassGuard on desktop](assets/screenshot-desktop.png) | ![PassGuard on mobile](assets/screenshot-mobile.png) |
+| ![PassGuard on desktop](assets/password-strength-checker-screenshot-desktop.png) | ![PassGuard on mobile](assets/password-strength-checker-screenshot-mobile.png) |
 
 ## Run it locally
 
